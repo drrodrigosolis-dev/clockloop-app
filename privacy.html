@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ClockLoop Privacy Policy</title><meta name="description" content="What ClockLoop records, where it is kept, and what the developer never receives.">
+<style>
+:root{--bg:#f8f9fb;--fg:#1d2230;--mut:#5d6474;--ac:#2a5bd7;--card:#eaeef6;--line:#d6dbe6}
+@media (prefers-color-scheme:dark){:root{--bg:#12151c;--fg:#e8ebf2;--mut:#a0a8b8;--ac:#7fa2ff;--card:#1b202b;--line:#2b3140}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:42rem;margin:0 auto;padding:1.5rem 16px 3rem}
+h1{font-size:2rem;line-height:1.2;margin:.5rem 0}h2{font-size:1.3rem;margin:2rem 0 .3rem}
+a{color:var(--ac)}nav{display:flex;gap:1rem;flex-wrap:wrap;padding:1rem 0;border-bottom:1px solid var(--line)}nav a{font-weight:600;text-decoration:none}
+.card{background:var(--card);border-radius:12px;padding:.8rem 1rem;margin:1rem 0}.mut{color:var(--mut);font-size:.9rem}
+code{font-size:.85em;word-break:break-all}section{border-top:1px solid var(--line);margin-top:3rem}
+</style></head><body><main>
+<nav><a href="index.html">ClockLoop</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="#es">Español</a></nav>
+<h1>ClockLoop privacy policy</h1>
+<p>Effective: December 28, 2026</p>
+<div class="card"><strong>In short:</strong> the developer of ClockLoop receives none of your data. The app has no account, ads, analytics, tracking or third-party code. Like every developer, we get download, sales and crash figures from Apple that do not name anyone.</div>
+<h2>What is recorded</h2>
+<ul>
+<li>Time entries: start, end, time zone and your note.</li>
+<li>Project and client names, rates, currency, rounding and weekly targets.</li>
+<li>Timesheets, what they billed, and the "Your name and details" text you add for them.</li>
+<li>Days you closed or marked as days off, and your settings.</li>
+</ul>
+<h2>Where it is kept</h2>
+<p><strong>On your device.</strong> In ClockLoop's own storage, with copies of the records beside it (see "Copies the app makes"). ClockLoop does not add its own encryption there. On iPhone the records are readable by the app after the first unlock following a restart. The app does not exclude them from your device backups.</p>
+<p><strong>Widgets.</strong> On iPhone the app also writes the running timer (project name or "No project", and start time), today's total, a few recent project names and the last one used to a small file shared only with ClockLoop's widgets. Notes are not in that file.</p>
+<p><strong>In your iCloud, through ClockLoop's sync, only if you turn it on.</strong> Sync is off until you turn on "Sync with iCloud". Your records are then copied to the private database of your own iCloud account (Apple's CloudKit), so your Mac and iPhone show the same time. The developer cannot see that database.</p>
+<p><strong>iCloud Backup includes ClockLoop's data, even with sync off.</strong> iCloud Backup is your iPhone's own backup, separate from ClockLoop's sync. If it is on for your iPhone and for ClockLoop, it holds ClockLoop's records and their copies in your iCloud.</p>
+<h2>Copies the app makes</h2>
+<p>ClockLoop copies its records into a folder called Backups, inside its own storage on that device. It does this when a new version of the app first opens your data, before sync is turned on, before a restore, and when an update changes how records sync while sync is on. If its data is damaged, it also keeps a copy of the damaged files as they are. ClockLoop's sync does not upload these copies.</p>
+<ul>
+<li><strong>Safety copy before a restore:</strong> a copy of your records as they were. ClockLoop never deletes it. If it can't be made, nothing is restored. On Mac, the restore result can show it in Finder.</li>
+<li>The copies made before sync is turned on, or before an update changes syncing, are also kept. Of the other routine copies, the app keeps the five newest; copies made before a data upgrade, and copies of damaged data, are never deleted by the app.</li>
+</ul>
+<h2>Backup files and restore</h2>
+<p>"Back up (JSON)" makes one file only when you ask, and saves it where you choose. It holds your clients, projects, rates, time entries with their notes, closed days, timesheets and bills, and your name and details. It leaves out settings and deleted records (except a deleted timesheet that still has a bill). <strong>The file is not encrypted: anyone who opens it can read it.</strong> If you save it to a cloud folder, that service gets a copy.</p>
+<p>"Restore from a copy" reads only the file you choose. It adds what is missing, and brings back a deleted record only if you tick it. With sync on, what it adds is synced like any other record.</p>
+<p>On Mac, outside its own storage, ClockLoop can open or save only files you choose.</p>
+<h2>What is encrypted</h2>
+<p>In iCloud these are stored in CloudKit's encrypted fields: notes, project and client names, rates, currency, rounding, the billed contents of timesheets, what you left out of or accepted on a timesheet, and your name and details.</p>
+<p>Apple says third-party app data stored in iCloud is "always encrypted in transit and on server" (<a href="https://support.apple.com/en-us/102651">iCloud data security overview</a>).</p>
+<p><strong>Encrypted is not the same as end-to-end encrypted.</strong> With Apple's standard data protection, Apple keeps the keys, so it could technically read what is stored. If you turn on Apple's Advanced Data Protection, the encrypted fields listed above become end-to-end encrypted. The following are not, even then, so Apple could technically read them:</p>
+<ul>
+<li>when each time entry started and ended, and when you last answered "Still working?" for it</li>
+<li>the time zone of each entry</li>
+<li>the period a timesheet covers</li>
+<li>days you marked as days off or closed</li>
+<li>when a bill was marked</li>
+<li>each project's colour and weekly target</li>
+<li>when records were made, changed or deleted, internal identifiers and on/off marks</li>
+</ul>
+<h2>Calendar (optional)</h2>
+<p>If you choose "Show my calendar" and allow access, ClockLoop reads events from your calendars to suggest time you did not record. Holiday, birthday and subscribed calendars are left out unless you turn them on, and you can turn any calendar off. It never changes your calendar and does not keep the events. If you add a suggestion, its title and time become a time entry, which syncs like any other.</p>
+<h2>Notifications, Lock Screen and Siri</h2>
+<p>Reminders ("Still working?", close your day, week review) are made on your device. Notes never show outside ClockLoop: not on the Lock Screen, in widgets, Control Center, notifications, Siri, or the Mac menu bar and its VoiceOver label. Those show the project name, or "No project". Notes show inside the app, including the panel that opens from the menu bar. On iPhone, the running timer's project name shows on the Lock Screen and in the Dynamic Island. This is on to begin with; you can turn it off in ClockLoop's Settings &gt; Lock Screen &gt; "Show the running timer". Widgets and notifications on the Lock Screen follow your device settings. Siri and Shortcuts can start, stop and report the running timer, and get your project names so they can offer them.</p>
+<p>On Mac, while a "Still working?" question is open, ClockLoop reads how long ago the keyboard or mouse was last used (never what you type) to suggest when your break began. It may be kept on your Mac with that reminder. It becomes part of your records only if you choose "Stop at … (last use)": that time is then the entry's end, and with sync on it syncs like any entry.</p>
+<p>With sync on, the app registers with Apple for silent signals that something changed.</p>
+<h2>Purchases</h2>
+<p>The trial and ClockLoop Pro are handled by the App Store. One ClockLoop Pro purchase unlocks both the iPhone and the Mac app for the same Apple Account. With Family Sharing, up to five family members can use it too, if Share My Purchases is turned on. The app asks the App Store whether your Apple Account owns Pro or started the trial, and keeps the answer, the trial's start date, any pending Ask to Buy request and a check of the device clock on your device. ClockLoop has no server, so the app sends the developer nothing about your purchase. Apple handles the payment, and says the purchase receipts developers can access do not include personal data.</p>
+<h2>Sharing and exports</h2>
+<p>The developer receives none of your records. "All entries as CSV" holds every entry that isn't deleted, with client, project and note. A timesheet (PDF or CSV) holds what you see on it. These files, and backup files, leave the app only when you share or save them. When you open a timesheet to share it, or share or save all entries as CSV, ClockLoop writes the file to its temporary storage and does not delete it itself.</p>
+<h2>Deleting your data</h2>
+<ul>
+<li><strong>One entry:</strong> open it and choose "Delete entry" ("Delete" on the Mac). It disappears from your devices, but a copy marked as deleted stays in ClockLoop's storage (and in iCloud with sync on), so the deletion reaches your other devices. An entry on a billed timesheet can be deleted only after that timesheet is unmarked. A draft timesheet can be deleted the same way.</li>
+<li><strong>There is no "delete everything" button in the app.</strong></li>
+<li><strong>The iCloud copy:</strong> you manage iCloud storage in Settings &gt; your name &gt; iCloud. If ClockLoop's data in iCloud is deleted, your devices keep their records, stop syncing, and do not upload again unless you say so.</li>
+<li><strong>Turning sync off</strong> stops syncing and keeps both the device records and the iCloud copy.</li>
+<li><strong>Signing out or switching iCloud accounts:</strong> syncing stops and your records stay. Nothing goes to another account unless you say so. To spot a switch, ClockLoop keeps on your device the ID iCloud gives your account for this app.</li>
+<li><strong>This device:</strong> on iPhone, delete the app. On Mac, also remove <code>~/Library/Containers/app.clockloop.ios</code> after quitting ClockLoop. That removes the app's own copies, the safety copies included. Files you saved or shared stay where you put them, and device backups made earlier may still contain your records.</li>
+</ul>
+<h2>Changes and contact</h2>
+<p>Changes are posted on this page. Questions: looptecklabs@gmail.com</p>
+<p class="mut">© 2026 LoopTeckLabs. ClockLoop.</p>
+<section id="es" lang="es-MX">
+<h1>Política de privacidad de ClockLoop</h1>
+<p>Vigente desde: 28 de diciembre de 2026</p>
+<div class="card"><strong>En resumen:</strong> quien desarrolla ClockLoop no recibe ninguno de tus datos. La app no tiene cuentas, anuncios, analíticas, rastreo ni código de terceros. Como todos los desarrolladores, recibimos de Apple cifras de descargas, ventas y fallos que no identifican a nadie.</div>
+<h2>Qué se registra</h2>
+<ul>
+<li>Registros de tiempo: inicio, fin, zona horaria y tu nota.</li>
+<li>Nombres de proyectos y clientes, tarifas, moneda, redondeo y metas semanales.</li>
+<li>Hojas de horas, lo que facturaron y el texto con tu nombre y datos que agregues.</li>
+<li>Los días que cerraste o marcaste como libres, y tus ajustes.</li>
+</ul>
+<h2>Dónde se guarda</h2>
+<p><strong>En tu dispositivo.</strong> En el almacenamiento propio de ClockLoop, con copias de los registros al lado (ve "Copias que hace la app"). ClockLoop no agrega un cifrado propio ahí. En iPhone la app puede leer los registros después del primer desbloqueo tras reiniciar. La app no los excluye de los respaldos de tu dispositivo.</p>
+<p><strong>Widgets.</strong> En iPhone la app también escribe el cronómetro en marcha (nombre del proyecto o "Sin proyecto", y hora de inicio), el total del día, algunos proyectos recientes y el último que usaste en un archivo pequeño que solo comparte con los widgets de ClockLoop. Las notas no van en ese archivo.</p>
+<p><strong>En tu iCloud, mediante la sincronización de ClockLoop, solo si la activas.</strong> Está apagada hasta que actives "Sincronizar con iCloud". Entonces tus registros se copian a la base de datos privada de tu propia cuenta de iCloud (CloudKit de Apple), para que tu Mac y tu iPhone muestren el mismo tiempo. Quien desarrolla la app no puede ver esa base.</p>
+<p><strong>Respaldo de iCloud incluye los datos de ClockLoop, aunque la sincronización esté apagada.</strong> Respaldo de iCloud es el respaldo de tu iPhone, aparte de la sincronización de ClockLoop. Si está activado en tu iPhone y para ClockLoop, guarda en tu iCloud los registros de ClockLoop y sus copias.</p>
+<h2>Copias que hace la app</h2>
+<p>ClockLoop copia sus registros en una carpeta llamada Backups, dentro de su propio almacenamiento en ese dispositivo. Lo hace cuando una versión nueva de la app abre tus datos por primera vez, antes de activar la sincronización, antes de restaurar y cuando una actualización cambia cómo se sincronizan los registros con la sincronización activada. Si sus datos están dañados, también guarda una copia de esos archivos tal como están. La sincronización de ClockLoop no sube estas copias.</p>
+<ul>
+<li><strong>Copia de seguridad antes de restaurar</strong> (en la app, "Copia de respaldo"): tus registros tal como estaban. ClockLoop nunca la borra. Si no se puede hacer, no se restaura nada. En Mac, el resultado de la restauración puede mostrarla en el Finder.</li>
+<li>Las copias hechas antes de activar la sincronización, o antes de que una actualización la cambie, también se conservan. De las demás copias de rutina, la app conserva las cinco más recientes; la app nunca borra las hechas antes de actualizar los datos ni las de datos dañados.</li>
+</ul>
+<h2>Archivos de respaldo y restauración</h2>
+<p>"Respaldar (JSON)" crea un archivo solo cuando lo pides y lo guarda donde tú elijas. Incluye tus clientes, proyectos, tarifas, registros de tiempo con sus notas, días cerrados, hojas de horas y facturas, y tu nombre y datos. No incluye ajustes ni registros eliminados (salvo una hoja de horas eliminada que todavía tenga una factura). <strong>El archivo no va cifrado: cualquiera que lo abra puede leerlo.</strong> Si lo guardas en una carpeta en la nube, ese servicio recibe una copia.</p>
+<p>"Restaurar desde una copia" lee solo el archivo que elijas. Agrega lo que falta y recupera un registro eliminado solo si lo marcas. Con la sincronización activada, lo que agrega se sincroniza como cualquier otro registro.</p>
+<p>En Mac, fuera de su propio almacenamiento, ClockLoop solo puede abrir o guardar archivos que tú elijas.</p>
+<h2>Qué va cifrado</h2>
+<p>En iCloud van en campos cifrados de CloudKit: las notas, los nombres de proyectos y clientes, las tarifas, la moneda, el redondeo, el contenido facturado de las hojas de horas, lo que dejaste fuera o aceptaste en ellas, y tu nombre y datos.</p>
+<p>Apple dice que los datos de apps de terceros en iCloud "siempre se encriptan en tránsito y en el servidor" (<a href="https://support.apple.com/es-mx/102651">resumen de seguridad de los datos de iCloud</a>).</p>
+<p><strong>Cifrado no es lo mismo que cifrado de extremo a extremo.</strong> Con la protección de datos estándar de Apple, Apple guarda las llaves, así que técnicamente podría leer lo almacenado. Si activas la Protección de datos avanzada de Apple, los campos cifrados de arriba quedan cifrados de extremo a extremo. Lo siguiente no, ni siquiera entonces, así que Apple técnicamente podría leerlo:</p>
+<ul>
+<li>cuándo empezó y terminó cada registro de tiempo, y cuándo respondiste por última vez "¿Sigues trabajando?"</li>
+<li>la zona horaria de cada registro</li>
+<li>el periodo que cubre una hoja de horas</li>
+<li>los días que marcaste como libres o cerrados</li>
+<li>cuándo se marcó una factura</li>
+<li>el color y la meta semanal de cada proyecto</li>
+<li>cuándo se crearon, cambiaron o eliminaron los registros, los identificadores internos y las marcas de sí/no</li>
+</ul>
+<h2>Calendario (opcional)</h2>
+<p>Si eliges "Mostrar mi calendario" y das permiso, ClockLoop lee los eventos de tus calendarios para sugerirte tiempo que no registraste. Los calendarios de días festivos, cumpleaños y suscripciones quedan fuera a menos que los actives, y puedes apagar cualquiera. Nunca cambia tu calendario ni guarda los eventos. Si agregas una sugerencia, su título y horario se vuelven un registro, que se sincroniza como los demás.</p>
+<h2>Notificaciones, pantalla bloqueada y Siri</h2>
+<p>Los recordatorios ("¿Sigues trabajando?", cerrar el día, revisar la semana) se crean en tu dispositivo. Las notas nunca se muestran fuera de ClockLoop: ni en la pantalla bloqueada, los widgets, el Centro de control, las notificaciones, Siri, ni en la barra de menús de la Mac o su etiqueta de VoiceOver. Ahí se muestra el nombre del proyecto o "Sin proyecto". Las notas se ven dentro de la app, incluido el panel que se abre desde la barra de menús. En iPhone, el nombre del proyecto del cronómetro en marcha aparece en la pantalla bloqueada y en la Dynamic Island. Viene activado; puedes apagarlo en Ajustes de ClockLoop &gt; Pantalla bloqueada &gt; "Mostrar el cronómetro en marcha". Los widgets y las notificaciones de la pantalla bloqueada siguen los ajustes de tu dispositivo. Siri y Atajos pueden iniciar, detener y decir qué cronómetro está en marcha, y reciben los nombres de tus proyectos para ofrecerlos.</p>
+<p>En Mac, mientras una pregunta "¿Sigues trabajando?" está abierta, ClockLoop lee hace cuánto se usó el teclado o el ratón (nunca lo que escribes) para sugerir cuándo empezó tu pausa. Puede quedar guardado en tu Mac junto con ese aviso. Solo pasa a tus registros si eliges "Detener: … (último uso)": esa hora queda como el fin del registro y, con la sincronización activada, se sincroniza como cualquier registro.</p>
+<p>Con la sincronización activada, la app se registra con Apple para recibir avisos silenciosos cuando algo cambia.</p>
+<h2>Compras</h2>
+<p>La prueba y ClockLoop Pro las gestiona el App Store. Una sola compra de ClockLoop Pro desbloquea la app de iPhone y la de Mac con la misma cuenta de Apple. Con Compartir en familia, hasta cinco familiares también pueden usarla, si la opción Compartir mis compras está activada. La app le pregunta al App Store si tu cuenta de Apple tiene Pro o empezó la prueba, y guarda en tu dispositivo la respuesta, la fecha de inicio de la prueba, cualquier solicitud pendiente de Pedir la compra y una revisión del reloj del dispositivo. ClockLoop no tiene servidor, así que la app no le envía a quien la desarrolla nada sobre tu compra. Apple gestiona el pago y dice que los recibos de compra a los que pueden acceder los desarrolladores no incluyen datos personales.</p>
+<h2>Compartir y exportar</h2>
+<p>Quien desarrolla la app no recibe ninguno de tus registros. "Todos los registros en CSV" incluye cada registro no eliminado, con cliente, proyecto y nota. Una hoja de horas (PDF o CSV) incluye lo que ves en ella. Estos archivos, y los de respaldo, salen de la app solo cuando tú los compartes o guardas. Cuando abres una hoja de horas para compartirla, o compartes o guardas todos los registros en CSV, ClockLoop escribe el archivo en su almacenamiento temporal y no lo borra por su cuenta.</p>
+<h2>Borrar tus datos</h2>
+<ul>
+<li><strong>Un registro:</strong> ábrelo y elige "Eliminar registro" ("Eliminar" en la Mac). Desaparece de tus dispositivos, pero queda una copia marcada como borrada en ClockLoop (y en iCloud si sincronizas) para que el borrado llegue a tus otros dispositivos. Un registro de una hoja de horas facturada solo se puede eliminar después de regresar esa hoja a borrador. Un borrador de hoja de horas se puede eliminar igual.</li>
+<li><strong>La app no tiene un botón para borrar todo.</strong></li>
+<li><strong>La copia en iCloud:</strong> el almacenamiento de iCloud se administra en Configuración &gt; tu nombre &gt; iCloud. Si se eliminan los datos de ClockLoop en iCloud, tus dispositivos conservan sus registros, dejan de sincronizar y no vuelven a subirlos sin tu permiso.</li>
+<li><strong>Apagar la sincronización</strong> la detiene y conserva tanto los registros del dispositivo como la copia en iCloud.</li>
+<li><strong>Cerrar sesión o cambiar de cuenta de iCloud:</strong> la sincronización se detiene y tus registros se quedan. Nada se envía a otra cuenta sin tu permiso. Para notar el cambio, ClockLoop guarda en tu dispositivo el identificador que iCloud le da a tu cuenta para esta app.</li>
+<li><strong>Este dispositivo:</strong> en iPhone, borra la app. En Mac, además elimina <code>~/Library/Containers/app.clockloop.ios</code> después de cerrar ClockLoop. Eso borra las copias propias de la app, incluidas las de respaldo previas a restaurar. Los archivos que guardaste o compartiste siguen donde los pusiste, y los respaldos del dispositivo hechos antes pueden seguir conteniendo tus registros.</li>
+</ul>
+<h2>Cambios y contacto</h2>
+<p>Los cambios se publican en esta página. Preguntas: looptecklabs@gmail.com</p>
+<p class="mut">© 2026 LoopTeckLabs. ClockLoop.</p>
+</section>
+</main></body></html>
